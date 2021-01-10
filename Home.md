@@ -64,7 +64,7 @@ At the end of the conversation that criticizes at and his descendants, we know i
 
 ![103768091-824f0f80-502a-11eb-8643-64008da028d4](https://user-images.githubusercontent.com/74146562/104132672-8a3ee480-5387-11eb-92d4-02abb3196fef.gif)
 
-## The last part
+## The third part
 for this part we create comparison between the previous project EX2 in Java to this project in Python it called CompareAndRunTimeTesting. we need to compare the run time all of the algorithm for a some  graph we get and keep the result in table, we also create the comparison with networkx library python .
  
 The  comparison its  between  the algorithms we used in our project in Python to the same algorithms we used in java in EX2 project, and also to the build-in python library for graphs - 'networkx'. The  comparison has two important things - intactness and run-time. In the 'intactness' we compare the outputs of the different algorithms in python, java, and networkx, and make sure they all give the same output, and in the 'run-time'  we need to run the algorithms on different graphs, and compare the time of the algorithm  to finish its work.
