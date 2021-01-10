@@ -56,6 +56,9 @@ First depth search (DFS) starts from a node that receives from the isConnected f
 
 At the end of the conversation that criticizes at and his descendants, we know if at itself has a path to each node earlier in the stack. If so, the call repeats, leaving the at in the stack to keep the variable. If not, then at must be the root of its strongly connected component, consisting of at along with later nodes in a stack of at (such nodes have paths back to at, but not to any previous node, because if they had paths to previous nodes So at will also have paths to previous nodes and that's a lie). The connected component rooted in at node from the stack and is returned, retaining the variable again
 
+
+![103768091-824f0f80-502a-11eb-8643-64008da028d4](https://user-images.githubusercontent.com/74146562/104132672-8a3ee480-5387-11eb-92d4-02abb3196fef.gif)
+
 ## The last part
 for this part we create comparison between the previous project EX2 in Java to this project in Python it called CompareAndRunTimeTesting. we need to compare the run time all of the algorithm for a some  graph we get and keep the result in table, we also create the comparison with networkx library python .
  
