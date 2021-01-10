@@ -1,6 +1,6 @@
 # **_`welcome to our final project `_**
 
-_The main goal of this project is to create directed weighted graph with some methods that we can use in our graph._
+_The main goal of this project is to create directed weighted graph with some methods that we can use in our graph on python._
 
 ## there are three part in the project:
 
@@ -48,5 +48,5 @@ The function generate Json file from the graph and export the .txt new file to t
 **Load to Json**
 The function get the name of the file and create path to the file that need to be in the project file, in order to read the json we create desrializeble function that know how to read Json object and to load thia into graph. The function also check if the graph is null .
 
-## Graph comparing
+## comparing algorithm
 here, we compare  between  the algorithms we used in our project to the same algorithms we used in java in EX2 project, and also to the build-in python library for graphs - 'networkx'. The  comparison has two important things - intactness and run-time. In the 'intactness' we compare the outputs of the different algorithms in python, java, and networkx, and make sure they all give the same output, and in the 'run-time'  we need to run the algorithms on different graphs, and compare the time the algorithm has to finish its work.
