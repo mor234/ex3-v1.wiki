@@ -19,6 +19,8 @@ in the first part we need to create a directed weighted graph, we going to repre
 *  remove node 
 * get the neighbors from/to node.
 
+we also implemented test for this class.
+
 ## The second part of the project
 in the second part we are creating algorithm class that called GraphAlgo which initiate the graph and its is used in order to run four main methods.
 
@@ -27,6 +29,9 @@ in the second part we are creating algorithm class that called GraphAlgo which i
 * Save  to json - The function generate Json file from the graph and export the .txt new file to the project file, the json will contain all the edges in array and after that all the nodes in array.
 * Load from json - The function get the name of the file and create path to the file that need to be in the project file, in order to read the json we create desrializeble function that know how to read Json object and to load thia into graph. The function also check if the graph is null .
 * plot graph- drawing the graph by  using matplotlib to do that.
+ 
+we also implemented test for this class.
+
 
 
 ## The algorithms we used
