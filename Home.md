@@ -35,6 +35,9 @@ This algorithm uses the weights of the edges to find the path that minimizes the
 * Once the algorithm has found the shortest path between the source node and another node, that node is marked as "visited" and added to the path.
 * The process continues until all the nodes in the graph have been added to the path. This way, we have a path that connects the source node to all other nodes following the shortest path possible to reach each node.
 
+![download](https://user-images.githubusercontent.com/74146562/104129213-8786c400-5374-11eb-8780-462a08878276.png)
+ 
+
 **in the connected_component** we use in tarjan algorithm.  The algorithm takes a directed graph as input, and produces a partition of the graph's vertices into the graph's strongly connected components. Each vertex of the graph appears in exactly one of the strongly connected components. Any vertex that is not on a directed cycle forms a strongly connected component all by itself: for example, a vertex whose in-degree or out-degree is 0, or any vertex of an acyclic graph.
 ### The basic idea of the algorithm is this:
  a depth-first search (DFS) begins from an arbitrary start node (and subsequent depth-first searches are conducted on any nodes that have not yet been found). As usual with depth-first search, the search visits every node of the graph exactly once, declining to revisit any node that has already been visited. 
