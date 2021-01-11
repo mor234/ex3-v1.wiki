@@ -3,7 +3,7 @@ we compared the run time of the following algorithms on graphs:
 - connected component (a node is a part of)
 - connected componenets (all the connected compponenets of the graph)
 
-We compared the results and run time between this implementation, networkx implementation, and an implementation in java, that was done in earlier exercise. The graphs we used for this testing can be found in the directory: Graphs_on_circle   
+We compared the results and run time between this implementation, networkx implementation, and an implementation in java, that was done in earlier exercise. The graphs we used for this testing can be found in the directory Graphs_on_circle   
         
 
 
