@@ -31,6 +31,9 @@ in the second part we are creating algorithm class that called GraphAlgo which i
 * plot graph- drawing the graph by  using matplotlib to do that.
  
 we also implemented test for this class.
+## Plot Example:  
+![graph_small](https://user-images.githubusercontent.com/74142128/104180618-14ce2500-5416-11eb-9cd2-be8fc4c14c50.png)
+
 
 
 
