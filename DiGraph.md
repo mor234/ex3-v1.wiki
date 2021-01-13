@@ -4,12 +4,13 @@ NodeData represents a node in a graph and each node has key.
 
 **NodeData have:**
 
-* the id of the node 
-* location of the node
+* The id - every vertex had it's id number. 
+* postion- location of the node
 * tag- the number of last id ( used in the algorithm)
-* dictionary for the for all the node and all the edges in the graph
-* a methods that representing the node and allows to print the node tag 
-* visited and is_part_of_scc (that use in graph algorithms) 
+* self.out_edge_nodes- a dictionary containing data about edges coming out of every node.
+* self.in_edge_nodes- a dictionary containing data about edges coming from other nodes to current node.
+*  repr- a methods that representing the node and allows to print the node tag 
+* visited and is_part_of_scc - use in graph algorithms 
 
 **The Digraph has a lot of methods functions:**
 
