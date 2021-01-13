@@ -55,4 +55,6 @@ Then, we preform DFS again, but this time on the other direction of edges, and f
 after this we have 2 lists- one off all the nodes that are reachable from the given node,
 and one of all the nodes that can reach the given node.
 
+![DFS](https://user-images.githubusercontent.com/74146562/104501897-e785a080-55e8-11eb-936b-5e69461376f4.png)
+
 
