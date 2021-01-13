@@ -14,3 +14,12 @@ This class contains this methods:
  and the second method- will return only the scc of spesific node.
 * plot graph - this method will open a window that draw the graph this object holds by using matplotlib.
 
+| Function  | Explanation |
+| ------------- | ------------- |
+|   get_graph   | Return the underlying graph of which the algorithm works    |
+|    load_from_json  |   loads a graph from a file via Deserialization  |
+|   save_to_json   |  saves a graph to a file via Serialization   |
+|  shortest_path  | return the amount of changes the graph had  |
+|    connected_component  | Finds the Strongly Connected Component  between given nodes, return the list of nodes in the Strongly Connected Component    |
+|     connected_components |  returns a list of the shortest path  |
+|    plot_graph |  Saves the graph into json format   |
