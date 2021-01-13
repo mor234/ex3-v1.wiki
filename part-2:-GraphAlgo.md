@@ -23,7 +23,15 @@ This class contains this methods:
 |    connected_component  | Finds the Strongly Connected Component  between given nodes, return the list of nodes in the Strongly Connected Component    |
 |     connected_components |  returns a list of the shortest path  |
 |    plot_graph |  Saves the graph into json format   |
-## Plot Example:  
+]
+
+
+
+
+
+
+
+### Plot Example:  
 ![graph_small](https://user-images.githubusercontent.com/74142128/104180618-14ce2500-5416-11eb-9cd2-be8fc4c14c50.png)
 
 
@@ -54,5 +62,6 @@ We use Depth first search (DFS) to find all the nodes their is a path from the n
 Then, we preform DFS again, but this time on the other direction of edges, and find all the nodes that their is a path from them to the node we recived in the function.
 after this we have 2 lists- one off all the nodes that are reachable from the given node,
 and one of all the nodes that can reach the given node.
+we find all the nodes that are in both lists- and thse node are the nodes that are the connected component the given node is a part of.
 
 
