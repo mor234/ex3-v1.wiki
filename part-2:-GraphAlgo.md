@@ -64,4 +64,10 @@ after this we have 2 lists- one off all the nodes that are reachable from the gi
 and one of all the nodes that can reach the given node.
 we find all the nodes that are in both lists- and thse node are the nodes that are the connected component the given node is a part of.
 
+### **In the connected_components** we use the connected_component algorithm
+### The basic idea of the algorithm is this:
+each node has a vaiable called is_part_of_scc, which we used.
+we initilaised it to false in all the nodes' and then we colled to the function connected_component for each node his is_part_of_scc variable was false. 
+in the function connected_component, each node that was returned as part of a list of conected componet, his  is_part_of_scc variable changed to true. 
+
 
