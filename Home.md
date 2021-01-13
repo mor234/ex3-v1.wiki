@@ -1,5 +1,5 @@
 # **_`welcome to our final project `_**
-#Directed weighted graph implementation in python
+# Directed weighted graph implementation in python
 
 _The main goal of this project is to create directed weighted graph with some methods that we can use in our graph on python._
 
