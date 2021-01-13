@@ -23,7 +23,7 @@ This class contains this methods:
 |    connected_component  | Finds the Strongly Connected Component  between given nodes, return the list of nodes in the Strongly Connected Component    |
 |     connected_components |  returns a list of the shortest path  |
 |    plot_graph |  Saves the graph into json format   |
-]
+
 
 
 
