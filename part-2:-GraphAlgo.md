@@ -32,7 +32,7 @@ This class contains this methods:
 
 
 ### Plot Example:  
-![graph_small](https://user-images.githubusercontent.com/74142128/104180618-14ce2500-5416-11eb-9cd2-be8fc4c14c50.png)
+![plot](https://user-images.githubusercontent.com/74146562/104503999-7f37be80-55ea-11eb-9f1b-7fd54b775c82.png)
 
 
 
