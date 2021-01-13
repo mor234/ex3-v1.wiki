@@ -50,9 +50,9 @@ This algorithm uses the weights of the edges to find the path that minimizes the
 depth search (DFS) starts with the initial node of the graph G, and then goes to deeper and deeper until we find the goal node or the node which has no children. The algorithm, then backtracks from the dead end towards the most recent node that is yet to be completely unexplored.
  
 ### The basic idea of the algorithm is this:
-First depth search (DFS) starts from a node that receives from the isConnected function (passes over nodedata) the nodes are located on a stack in the order of their visit. When the first depth search recursively visits the at node and its descendants, those nodes do not necessarily suck out of the pile when this recursive call returns. The essential unchanging characteristic is that a node remains in a stack after its visit if and only if there is a path in the input graph from it to any node earlier in the stack. In other words, in DFS a junction is removed from the stack only after crossing all of its connected paths. When the DFS goes back it will remove the nodes in a single path and return to the root to start a new path.
+We use Depth first search (DFS) to find all the nodes their is a path from the node we recived in the function to them.
+Then, we preform DFS again, but this time on the other direction of edges, and find all the nodes that their is a path from them to the node we recived in the function.
+after this we have 2 lists- one off all the nodes that are reachable from the given node,
+and one of all the nodes that can reach the given node.
 
-At the end of the conversation that criticizes at and his descendants, we know if at itself has a path to each node earlier in the stack. If so, the call repeats, leaving the at in the stack to keep the variable. If not, then at must be the root of its strongly connected component, consisting of at along with later nodes in a stack of at (such nodes have paths back to at, but not to any previous node, because if they had paths to previous nodes So at will also have paths to previous nodes and that's a lie). The connected component rooted in at node from the stack and is returned, retaining the variable again
 
-
-![103768091-824f0f80-502a-11eb-8643-64008da028d4](https://user-images.githubusercontent.com/74146562/104132672-8a3ee480-5387-11eb-92d4-02abb3196fef.gif)
