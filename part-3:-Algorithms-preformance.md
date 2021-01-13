@@ -7,7 +7,7 @@ We compared the results and run time between this implementation, networkx imple
         
 
 
-![runtime](https://user-images.githubusercontent.com/74146562/104462228-f7858c00-55b8-11eb-8d7f-33f41229424a.png)
+![runtime](https://user-images.githubusercontent.com/74146562/104507149-038c4080-55ef-11eb-97f4-a467db754e42.png)
 
 
 
