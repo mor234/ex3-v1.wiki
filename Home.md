@@ -55,10 +55,8 @@ This algorithm uses the weights of the edges to find the path that minimizes the
 
  using by  priority queue where the shortest path is always taken.  it puts the path into a list, and returns it and the distance from node id1 to  node id2, the distance is calculated by using the weight of the edges in the path.
 
-### **In the connected_component** we use in tarjan algorithm. 
-Finds and returns the strongly connected components, in a given graph.
-
- The algorithm takes a directed graph as input, and produces a partition of the graph's vertices into the graph's strongly connected components. Each vertex of the graph appears in exactly one of the strongly connected components. Any vertex that is not on a directed cycle forms a strongly connected component all by itself: for example, a vertex whose in-degree or out-degree is 0, or any vertex of an acyclic graph.
+### **In the connected_component** we use in Depth first search (DFS) algorithm
+depth search (DFS) starts with the initial node of the graph G, and then goes to deeper and deeper until we find the goal node or the node which has no children. The algorithm, then backtracks from the dead end towards the most recent node that is yet to be completely unexplored.
  
 ### The basic idea of the algorithm is this:
 First depth search (DFS) starts from a node that receives from the isConnected function (passes over nodedata) the nodes are located on a stack in the order of their visit. When the first depth search recursively visits the at node and its descendants, those nodes do not necessarily suck out of the pile when this recursive call returns. The essential unchanging characteristic is that a node remains in a stack after its visit if and only if there is a path in the input graph from it to any node earlier in the stack. In other words, in DFS a junction is removed from the stack only after crossing all of its connected paths. When the DFS goes back it will remove the nodes in a single path and return to the root to start a new path.
