@@ -1,5 +1,6 @@
 this class implement directed weighted graph data structure that contains several nodes (vertex) with edges between them.
-this class is used for representing nodes in the graph called NodeData, NodeData is a node object class.
+the nodes represented as dictinary containing node data, the key is the id, and a dictionary of edges, the key is a tuple of the source and dest, and the value is the weight of the edge.
+The class that is used for representing nodes in the graph called NodeData, NodeData is a node object class.
 NodeData represents a node in a graph and each node has key.
 
 **NodeData have:**
